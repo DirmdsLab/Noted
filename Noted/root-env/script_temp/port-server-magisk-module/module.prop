@@ -1,0 +1,6 @@
+id=port-server
+name=Port Server
+version=1.0
+versionCode=1
+author=Local
+description=Starts the configured Socat port forwards 30 seconds after Android boot
